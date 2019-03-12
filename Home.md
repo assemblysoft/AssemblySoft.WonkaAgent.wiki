@@ -36,18 +36,16 @@ config - the essential files for both the website and agent. **NOTE - after gett
 
 
 blob (core tasks) - for building the blob
---------------------------
 1) the .tasks definition
 2) zipped archive of the assets, scripts and tasks directories.
 
 bootstrap
-------------------
 needs manually running before firing off the agent to setup the network path for the local files (see below)
 also contains key settings, such as the developers working directory for a developer setup
 
 
 local  - this gets copied for network consumption (local network tasks) - local set of tasks, assets, scripts and the agent that will run both sets of tasks
--------------------------------
+
 the .tasks definition that will run locally
 this gets deployed to a share on the network. the location of the share is in the bootstrap .reg
 
@@ -56,7 +54,6 @@ i.e \\<Your Share root>\Your share path\
 
 
 ## Getting started
---------------------
 1)
 configure and run bootstrap .reg
 i.e agent-Developer-Setup.reg
